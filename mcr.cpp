@@ -32,7 +32,7 @@ int main(){
 				cout << "Player 2: ";
 			cout << "Which cell to mark? i:[0..2], j:[0..2]: "; 
 			cin >> i >> j;
-			while((i<0||i>2||j<0||j>2)){
+			while((i<0||i>2||j<0||j>2)||(game[i][j]!=" ")){
 				cout << "Reinput your position";
 				cin >> i >> j;
 			}
